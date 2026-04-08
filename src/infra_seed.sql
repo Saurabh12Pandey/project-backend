@@ -1,0 +1,2 @@
+INSERT IGNORE INTO pages (page_type, title, slug, content, meta_title, meta_description, status) VALUES 
+('infrastructure', 'Infrastructure', 'infrastructure', '{"sections":[{"id":"sec-infra-hero","type":"InfrastructureHeroSection","visible":true},{"id":"sec-infra-intro","type":"InfrastructureIntroSection","visible":true},{"id":"sec-infra-views","type":"InfrastructureViewsSection","visible":true},{"id":"sec-infra-cta","type":"CTASection","visible":true}]}', 'Infrastructure - TechniPlast', 'Cutting-Edge Infrastructure for Exceptional Packaging.', 'published');
